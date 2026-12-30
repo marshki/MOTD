@@ -3,7 +3,7 @@
 # motd
 #
 # Message of the day (MOTD) for interactive shells on macOS
-# & GNU/Linux (Debian, Raspberry Pi OS, RHEL, and Ubuntu.
+# & GNU/Linux (Debian, Raspberry Pi OS, RHEL, and Ubuntu).
 # For wired rigs @ New York University.
 #
 # Bash 3.2
