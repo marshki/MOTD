@@ -30,7 +30,7 @@ RUNNING PROCESSES.............: 89 (total)
 MEMORY USAGE..................: 91Mi used, 33Mi unused
 DISK USAGE....................: 7.1G total, 4.4G used, 2.4G available (66% used)
 IP ADDRESS....................: 172.22.114.85
-MAC ADDRESS...................: b8:27:eb:05:6a:c7#
+MAC ADDRESS...................: b8:27:eb:05:6a:c7
 ```
 
 ## Supported systems
