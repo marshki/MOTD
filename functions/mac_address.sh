@@ -1,4 +1,4 @@
-#!/usr/bin/env/bash
+#!/usr/bin/env bash
 # Mac address of the default-route interface.
 
 default_interface() {

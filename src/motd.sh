@@ -89,7 +89,7 @@ main() {
     mount=/
     iface=$(ip route show default 2>/dev/null | awk '{print $5; exit}')
     ip_addr=$(ip -4 addr show dev "$iface" 2>/dev/null | awk '/inet / {print $2; exit}' | cut -d/ -f1)
-    mac_addr=$(cat "/sys/class/net/$iface/address" 2>/dev/null)#
+    mac_addr=$(cat "/sys/class/net/$iface/address" 2>/dev/null)
     ;;
   esac
 

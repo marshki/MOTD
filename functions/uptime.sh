@@ -46,5 +46,4 @@ format_uptime() {
   fi
 }
 
-format_uptime 90061
 format_uptime "$(uptime_seconds)"
